@@ -4,9 +4,9 @@ collection: publications
 category: journal
 ref: "hmes-spdrl"
 permalink: /publications/hmes-spdrl/
-excerpt: "Self-predictive reinforcement learning improves the long-horizon operation of a hydrogen-based multi-energy system."
+excerpt: "Self-predictive reinforcement learning learns latent state-action dynamics to improve long-horizon operation of hydrogen-based multi-energy systems."
 date: 2026-01-17
-venue: "arXiv preprint"
+venue: "Manuscript in preparation"
 paperurl: "/files/papers/pu-2026-hmes-spdrl.pdf"
 authors: "Zhenyu Pu, Yu Yang, Lun Yang, Qing-Shan Jia, Xiaohong Guan, Costas J. Spanos"
 header:

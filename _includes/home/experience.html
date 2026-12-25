@@ -4,16 +4,80 @@
     <h2 id="experience-title">Experience</h2>
   </div>
 
-  <ol class="timeline">
-    {% for item in site.data.home.experience %}
-      <li class="timeline__item">
-        <p class="timeline__period">{{ item.period }}</p>
-        <div class="timeline__content">
-          <h3>{{ item.role }}</h3>
-          <p class="timeline__organization">{{ item.organization }}</p>
-          <p class="timeline__detail">{{ item.detail }}</p>
-        </div>
-      </li>
-    {% endfor %}
-  </ol>
+  <div class="experience-block">
+    <h3 class="experience-subheading">Research Experience</h3>
+    <div class="experience-list">
+      {% for item in site.data.home.research_experience %}
+        <article class="experience-item">
+          <div class="experience-item__head">
+            <div>
+              <h4>{{ item.title }}</h4>
+              {% if item.organization and item.organization != "" %}
+                <p class="experience-item__org">{{ item.organization }}</p>
+              {% endif %}
+            </div>
+            <p class="experience-item__period">{{ item.period }}</p>
+          </div>
+          <ul>
+            {% for bullet in item.bullets %}
+              <li>{{ bullet }}</li>
+            {% endfor %}
+          </ul>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="experience-block">
+    <h3 class="experience-subheading">Education</h3>
+    <ol class="timeline">
+      {% for item in site.data.home.education %}
+        <li class="timeline__item">
+          <p class="timeline__period">{{ item.period }}</p>
+          <div class="timeline__content">
+            <h4>{{ item.role }}</h4>
+            <p class="timeline__organization">{{ item.organization }}</p>
+            <p class="timeline__detail">{{ item.detail }}</p>
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+
+  <div class="experience-block">
+    <h3 class="experience-subheading">Honors &amp; Awards</h3>
+    <ul class="awards-list">
+      {% for award in site.data.home.awards %}
+        <li{% if award.highlight %} class="is-highlight"{% endif %}>
+          <span class="award__title">{{ award.title }}</span>
+          <span class="award__org">{{ award.organization }}</span>
+          <span class="award__year">{{ award.year }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+
+  <div class="experience-block">
+    <div class="experience-foot">
+      <div>
+        <h3 class="experience-subheading">Leadership &amp; Service</h3>
+        {% for item in site.data.home.leadership %}
+          <p class="service__role"><strong>{{ item.role }}</strong>, {{ item.organization }}</p>
+          <p class="service__period">{{ item.period }}</p>
+          <p class="service__detail">{{ item.detail }}</p>
+        {% endfor %}
+      </div>
+      <div>
+        <h3 class="experience-subheading">Skills</h3>
+        <dl class="skills-list">
+          {% for skill in site.data.home.skills %}
+            <div>
+              <dt>{{ skill.label }}</dt>
+              <dd>{{ skill.value }}</dd>
+            </div>
+          {% endfor %}
+        </dl>
+      </div>
+    </div>
+  </div>
 </section>

@@ -1,6 +1,6 @@
 ---
-title: "AI Data Center Physical Testbed & Digital Twin"
-subtitle: "A physical-digital experimental platform for thermal modeling and closed-loop cooling control"
+title: "AI Server Rack Testbed & Digital Twin"
+subtitle: "An instrumented rack-level platform for thermal modeling, data acquisition, and closed-loop cooling control"
 collection: project
 featured: true
 permalink: /projects/ai-data-center-testbed/
@@ -12,11 +12,12 @@ overview: >-
   AI data centers combine high rack power density, bursty accelerator workloads,
   and hybrid air–liquid cooling. These conditions make thermal dynamics strongly
   transient and difficult to reproduce with simulation alone. I led the design and
-  integration of a physical testbed that connects a rack-mounted AI server,
-  room-level cooling, field sensing, server telemetry, and a digital-twin interface
-  in one experimental loop. The platform provides a controlled environment for
-  validating control-oriented thermal models and testing monitoring and cooling
-  strategies before deployment at scale.
+  integration of an instrumented AI server-rack testbed that connects rack-level
+  computing, room cooling, field sensing, on-site photovoltaic and kinetic energy
+  harvesting, server telemetry, and a real-time 3D digital twin in one experimental
+  loop. The platform provides a controlled environment for validating
+  control-oriented thermal models and testing monitoring and cooling strategies
+  before deployment at scale.
 stats:
   - value: "NVIDIA L20"
     label: "AI server"
@@ -40,36 +41,39 @@ gallery:
     label: "Digital twin"
     caption: "DC TwinLab real-time monitoring view, synchronized with the physical testbed."
 contributions:
-  - title: "Led end-to-end platform design and commissioning"
+  - title: "Built an instrumented AI server-rack testbed"
     text: >-
-      Defined the sensing and control architecture, assembled the rack-room setup,
-      and brought the AI server, cooling unit, field devices, and data links into a
-      single operating testbed.
-  - title: "Built the multi-source sensing and acquisition layer"
+      Led the design and commissioning of the enclosed rack-room platform,
+      integrating the AI server, wall-mounted cooling unit, field instruments, and
+      data links. Added photovoltaic panels and bicycle-based mechanical energy
+      harvesting for on-site generation.
+  - title: "Integrated multi-source data acquisition"
     text: >-
-      Integrated 7 airflow sensors, 18 PT100 temperature probes, 3 power meters,
+      Deployed 7 airflow sensors, 18 PT100 temperature probes, 3 power meters,
       a door contact, and an AC controller over RS485/Modbus RTU, together with
       6 temperature/humidity sensors, 2 CO2 sensors, an illuminance sensor, a
       battery coulomb counter, and an MPPT unit.
-  - title: "Unified field measurements with server telemetry"
+  - title: "Connected server telemetry with field measurements"
     text: >-
-      Connected Ubuntu-based collection of CPU, memory, disk, GPU (NVML), fan,
-      and chassis power (BMC/IPMI) data with field measurements over TCP/JSON for
-      synchronized logging and preprocessing.
-  - title: "Developed the DC TwinLab digital-twin and control interface"
+      Acquired GPU metrics through NVML, fan speed and chassis power through
+      BMC/IPMI, and CPU, memory, and disk telemetry through Ubuntu-based
+      collection, aggregating them with field measurements over TCP/JSON for
+      synchronized logging.
+  - title: "Developed a real-time 3D digital twin and control interface"
     text: >-
-      Built the interface for real-time 3D monitoring, historical operation data
-      with export, and manual or automatic AC control, including setpoint, fan-speed,
-      and mode commands for control experiments.
+      Built a synchronized 3D digital twin for live and historical operating data,
+      with export and manual or automatic air-conditioning control, including
+      setpoint, fan-speed, and mode commands for control experiments.
 capabilities:
   - title: "Synchronized data acquisition"
     text: >-
-      Continuous logging of thermal, airflow, power, environmental, battery/MPPT,
-      and server telemetry within one experimental record.
-  - title: "Digital twin & operation data"
+      Continuous logging of thermal, airflow, power, environmental,
+      renewable-generation, battery/MPPT, and server telemetry within one
+      experimental record.
+  - title: "Real-time 3D digital twin"
     text: >-
-      Live 3D state visualization, historical queries, multi-signal trend
-      inspection, and CSV export for experiment analysis.
+      Synchronized live 3D state visualization, historical operation data,
+      multi-signal trend inspection, and CSV export for experiment analysis.
   - title: "Closed-loop cooling control"
     text: >-
       Remote AC commands and automatic strategies provide the actuation and

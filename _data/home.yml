@@ -11,27 +11,92 @@ profile:
 
 about:
   - "I am an M.S. candidate in Control Science and Engineering at Xi'an Jiaotong University, affiliated with the Institute of Systems Engineering, School of Automation Science and Engineering, and advised by Prof. Yu Yang."
-  - "My research develops principled reinforcement learning and learning-based decision-making methods for complex cyber-physical and interactive dynamical systems. The goal is to learn compact representations and predictive latent dynamics so that agents can make robust, efficient, and reliable long-horizon decisions under uncertainty."
-  - "I am particularly interested in physically grounded and decision-oriented learning for real-world autonomous systems, including energy systems and AI data centers. Current topics include latent dynamics learning, representation learning, model-augmented reinforcement learning, and decision-focused learning."
+  - "My research lies in learning-based control and decision-making for complex dynamical systems, with a particular interest in model-augmented reinforcement learning and dynamics modeling. I integrate physical knowledge and learned dynamics into reinforcement learning to enable reliable, adaptive, and data-efficient decision-making."
+  - "I am particularly interested in extending these approaches to robotic systems, including safe and agile locomotion, embodied intelligence, and autonomous robot control. I also work on AI data centers and integrated energy systems, where these ideas meet real-world thermal, power, and scheduling constraints."
 
 research:
-  - title: "Reinforcement Learning & Decision-Making"
-    description: "Model-based and model-free reinforcement learning for long-horizon decisions under uncertainty, with an emphasis on reliable and sample-efficient policy learning."
-  - title: "Representation & Latent Dynamics"
-    description: "Compact state and action representations, latent dynamics models, and self-predictive learning that make complex system behavior easier to reason about and control."
+  - title: "Model-Augmented Reinforcement Learning"
+    description: "Integrating physical knowledge and learned dynamics into reinforcement learning to enable reliable, adaptive, and data-efficient decision-making."
+  - title: "Dynamics Modeling & Predictive Representations"
+    description: "Hybrid physics-data dynamics, self-predictive latent models, and control-oriented modeling of complex dynamical systems."
+  - title: "Robotics & Embodied Intelligence"
+    description: "Extending model-augmented learning to robotic systems, including safe and agile locomotion, embodied intelligence, and autonomous robot control."
   - title: "Energy Systems & AI Data Centers"
-    description: "Learning and optimization for integrated energy systems, data-center thermal management, and other cyber-physical systems where decisions interact with physical dynamics."
+    description: "Applying learning-based control and optimization to integrated energy systems, data-center thermal management, and computing-workload scheduling."
 
-experience:
+research_experience:
+  - period: "2025 – Present"
+    title: "Optimized Scheduling Method for Multi-Stakeholder Low-Carbon Computing Service Systems"
+    organization: "National Key R&D Program of China"
+    bullets:
+      - "Developed hierarchical power models for AI data centers to characterize power consumption across chip, server, and rack levels."
+      - "Proposed a hybrid physics-data framework for control-oriented thermal dynamic modeling, capturing operating-dependent thermal coupling among racks and cooling infrastructures in large-scale hybrid air-and-liquid cooled data centers."
+      - "Investigating reinforcement learning-based workload scheduling under coupled computing, energy, and thermal constraints in large-scale AI data centers (in progress)."
+  - period: "2024 – Present"
+    title: "Coordinated Operation of Hydrogen-Integrated Multi-Energy Supply-Demand Systems"
+    organization: "National Key R&D Program of China"
+    bullets:
+      - "Developed an operational optimization model for hydrogen-based multi-energy systems capturing the nonlinear, coupled thermal, electrochemical, and pressure dynamics of electrolyzers, fuel cells, and hydrogen tanks."
+      - "Developed a self-predictive deep reinforcement learning framework that learns latent state-action transition representations from trajectory data and leverages the learned dynamics to improve value estimation."
+      - "Evaluated the proposed method against standard deep RL baselines in terms of convergence speed, training stability, and policy performance."
+  - period: "2025 – 2026"
+    title: "End-to-End Learning for Data Center Integrated Energy System Scheduling"
+    organization: ""
+    bullets:
+      - "Developed a multi-energy operational optimization model coordinating electricity, heating, and cooling between integrated energy systems and data centers, including data-center heat recovery."
+      - "Proposed an end-to-end learning framework that integrates uncertainty forecasting and optimization modules to balance prediction accuracy with downstream operational performance."
+      - "Constructed a differentiable optimization layer based on Lagrangian dual methods to enable task-oriented end-to-end scheduling."
+
+education:
   - period: "2024.09 – Present"
     role: "M.S. in Control Science and Engineering"
     organization: "Xi'an Jiaotong University"
-    detail: "Institute of Systems Engineering, School of Automation Science and Engineering · Advisor: Prof. Yu Yang"
+    detail: "Advisor: Prof. Yu Yang · GPA: 3.55/4.0 (88.57/100)"
   - period: "2022.09 – 2024.04"
-    role: "Engineering Program in Artificial Intelligence"
-    organization: "Centrale Nantes"
-    detail: "Sino-French 4+4 joint program · Artificial intelligence algorithms and applications"
-  - period: "2020.09 – 2024.07"
+    role: "General Engineering Program, Specialization in Artificial Intelligence"
+    organization: "École Centrale de Nantes, France"
+    detail: "GPA: 3.63/4.0 (2022–2023) · 3.57/4.0 (2023–2024)"
+  - period: "2020.09 – 2024.06"
     role: "B.E. in Energy and Power Engineering"
     organization: "Xi'an Jiaotong University"
-    detail: "Xi'an, China"
+    detail: "GPA: 3.78/4.3 (89.8/100)"
+
+awards:
+  - title: "Outstanding Graduate Student"
+    organization: "Xi'an Jiaotong University"
+    year: "2025"
+    highlight: false
+  - title: "National Second Prize"
+    organization: "The 22nd China Post-Graduate Mathematical Contest in Modeling"
+    year: "2025"
+    highlight: true
+  - title: "First-Class Graduate Scholarship"
+    organization: "Xi'an Jiaotong University"
+    year: "2025"
+    highlight: false
+  - title: "Second Prize in Northwest Division"
+    organization: "The 20th China Graduate Electronics Design Contest"
+    year: "2025"
+    highlight: false
+  - title: "National Scholarship"
+    organization: "Ministry of Education of China"
+    year: "2021, 2022"
+    highlight: true
+  - title: "First Prize in Shaanxi Division"
+    organization: "Contemporary Undergraduate Mathematical Contest in Modeling"
+    year: "2021"
+    highlight: false
+
+leadership:
+  - role: "Vice President"
+    organization: "China–France Exchange Association"
+    period: "2024 – 2025"
+    detail: "Organized cultural exchange activities for students in the Sino-French engineering program."
+
+skills:
+  - label: "Programming"
+    value: "Python, C/C++, MATLAB, JavaScript"
+  - label: "Tools"
+    value: "PyTorch, TensorFlow, LaTeX, Git, Linux, Docker"
+  - label: "Languages"
+    value: "English CET-4: 561, CET-6: 456; French B2"
