@@ -1,0 +1,107 @@
+{% assign project = site.project | where: "featured", true | first %}
+{% if project %}
+<section id="projects" class="home-section" aria-labelledby="projects-title">
+  <div class="section-heading">
+    <p class="section-kicker">Selected Project</p>
+    <h2 id="projects-title">Projects</h2>
+  </div>
+
+  <article class="project-card">
+    <header class="project-card__header">
+      <div class="project-card__heading">
+        <h3>{{ project.title }}</h3>
+        <p class="project-card__subtitle">{{ project.subtitle }}</p>
+      </div>
+      <dl class="project-meta">
+        <div>
+          <dt>Role</dt>
+          <dd>{{ project.role }}</dd>
+        </div>
+        <div>
+          <dt>Affiliation</dt>
+          <dd>{{ project.institution }}</dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd>{{ project.status }}</dd>
+        </div>
+      </dl>
+    </header>
+
+    <p class="project-overview">{{ project.overview }}</p>
+
+    <div class="project-stats" aria-label="Platform specifications">
+      {% for stat in project.stats %}
+        <div class="project-stat">
+          <span class="project-stat__value">{{ stat.value }}</span>
+          <span class="project-stat__label">{{ stat.label }}</span>
+        </div>
+      {% endfor %}
+    </div>
+
+    <div class="project-gallery" aria-label="Project photo gallery">
+      {% for item in project.gallery %}
+        <figure class="project-gallery__item{% if forloop.first %} project-gallery__item--large{% endif %}">
+          <button
+            class="project-gallery__media"
+            type="button"
+            data-lightbox
+            data-lightbox-src="{{ item.image | relative_url }}"
+            data-lightbox-alt="{{ item.alt | escape }}"
+            data-lightbox-caption="{{ item.caption | escape }}"
+            aria-label="Enlarge image: {{ item.caption | escape }}"
+          >
+            <img
+              src="{{ item.image | relative_url }}"
+              alt="{{ item.alt | escape }}"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="project-gallery__label">{{ item.label }}</span>
+            <span class="project-gallery__zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption>{{ item.caption }}</figcaption>
+        </figure>
+      {% endfor %}
+    </div>
+
+    <div class="project-detail">
+      <h4>My Contributions</h4>
+      <ol class="project-contributions">
+        {% for item in project.contributions %}
+          <li>
+            <h5>{{ item.title }}</h5>
+            <p>{{ item.text }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+
+    <div class="project-detail">
+      <h4>Experiments &amp; Capabilities</h4>
+      <div class="capability-grid">
+        {% for item in project.capabilities %}
+          <article class="capability">
+            <h5>{{ item.title }}</h5>
+            <p>{{ item.text }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+
+    {% if project.related_publications %}
+      <div class="project-related">
+        <p class="project-related__label">Related publication</p>
+        {% for related in project.related_publications %}
+          <p class="project-related__title">
+            <a href="#pub-{{ related.ref }}">{{ related.label }}</a>
+          </p>
+          {% if related.note %}
+            <p class="project-related__note">{{ related.note }}</p>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
+  </article>
+</section>
+{% endif %}

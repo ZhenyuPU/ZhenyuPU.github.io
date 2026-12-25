@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
+  <body class="home-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    {% include home/header.html %}
+
+    <div class="home-shell">
+      {% include home/profile.html %}
+
+      <main id="main-content" class="home-main">
+        {% include home/about.html %}
+        {% include home/experience.html %}
+        {% include home/research.html %}
+        {% include home/publications.html %}
+        {% include home/project.html %}
+      </main>
+    </div>
+
+    <footer class="home-footer">
+      <div class="home-footer__inner">
+        <p>© {{ site.time | date: "%Y" }} Zhenyu Pu</p>
+        <p>
+          <a href="{{ '/files/ZhenyuPuCV.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://scholar.google.com/citations?user=aIYtljoAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        </p>
+      </div>
+    </footer>
+
+    {% include home/lightbox.html %}
+
+    {% include analytics.html %}
+    <script src="{{ '/assets/js/home.js' | relative_url }}"></script>
+  </body>
+</html>

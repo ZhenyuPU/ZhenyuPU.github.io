@@ -1,0 +1,46 @@
+{% assign publications = site.publications | sort: "date" | reverse %}
+<section id="publications" class="home-section" aria-labelledby="publications-title">
+  <div class="section-heading">
+    <p class="section-kicker">Selected Work</p>
+    <h2 id="publications-title">Publications</h2>
+  </div>
+
+  <div class="publication-list">
+    {% for post in publications %}
+      {% assign pdf_url = post.paperurl | relative_url %}
+      <article id="pub-{{ post.ref }}" class="publication">
+        <a
+          class="publication__media"
+          href="{{ pdf_url }}"
+          target="_blank"
+          rel="noopener"
+          aria-label="Open PDF: {{ post.title | escape }}"
+        >
+          {% if post.header.teaser %}
+            <img
+              src="{{ post.header.teaser | relative_url }}"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            >
+          {% endif %}
+        </a>
+
+        <div class="publication__body">
+          <p class="publication__venue">{{ post.venue }}</p>
+          <h3 class="publication__title">
+            <a href="{{ pdf_url }}" target="_blank" rel="noopener">{{ post.title }}</a>
+          </h3>
+          <p class="publication__authors">{{ post.authors | replace: "Zhenyu Pu", "<strong>Zhenyu Pu</strong>" }}</p>
+          <div class="publication__links">
+            {% if post.paperurl %}
+              <a class="publication__pdf" href="{{ pdf_url }}" target="_blank" rel="noopener">
+                PDF <span aria-hidden="true">↗</span>
+              </a>
+            {% endif %}
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>

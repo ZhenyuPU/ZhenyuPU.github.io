@@ -11,10 +11,10 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Zhenyu Pu / HomePage"
+title                    : "Zhenyu Pu"
 title_separator          : "-"
 name                     : "Zhenyu Pu (蒲溱宇)"
-description              : "personal description"
+description              : "Zhenyu Pu is an M.S. candidate in Control Science and Engineering at Xi'an Jiaotong University, working on reinforcement learning, latent dynamics, and learning-based decision-making for energy systems and AI data centers."
 url                      : https://zhenyupu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ZhenyuPU/ZhenyuPU.github.io"
@@ -24,11 +24,11 @@ repository               : "ZhenyuPU/ZhenyuPU.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : https://cdn.jsdelivr.net/gh/ZhenyuPU/picx-images-hosting@master/20241013/my_figure1.2pvne8ny2j60.webp
+  avatar           : "profile-home.webp"
   name             : "Zhenyu Pu"
   name_cn          : "蒲溱宇"
   pronouns         : # example: "she/her"  
-  bio              : "M.S. student, specialized in Reinforcement learning and complex networked system"
+  bio              : "M.S. Candidate in Control Science and Engineering"
   location         : "Xi'an, China"
   employer         : "Xi'an Jiaotong University"
   uri              : # URL
