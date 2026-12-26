@@ -24,7 +24,7 @@
   authors: "Zhenyu Pu, Yu Yang, Kailai Sun, Dawei Qiu, Xiaohong Guan, Costas J. Spanos"
   venue: "Applied Energy (under review)"
   pdf: "/files/papers/pu-2026-aidc-thermal.pdf"
-  image: "/images/publications/aidc-thermal-thumb.webp"
+  image: "/images/publications/ai_dc.png"
   ref: "aidc-thermal"
 
 - date: "2026-04-03"
@@ -32,7 +32,7 @@
   authors: "Zhenyu Pu, Yu Yang, Boning Zhao, Liang Yu, Xiaohong Guan"
   venue: "YAC 2026 (accepted)"
   pdf: "/files/papers/pu-2026-e2e-ies-dc.pdf"
-  image: "/images/publications/e2e-ies-dc-thumb.webp"
+  image: "/images/publications/E2E_IES_DC.png"
   ref: "e2e-ies-dc"
 
 - date: "2026-01-17"
@@ -40,5 +40,5 @@
   authors: "Zhenyu Pu, Yu Yang, Lun Yang, Qing-Shan Jia, Xiaohong Guan, Costas J. Spanos"
   venue: "Manuscript in preparation"
   pdf: "/files/papers/pu-2026-hmes-spdrl.pdf"
-  image: "/images/publications/hmes-spdrl-thumb.webp"
+  image: "/images/publications/SR_RL_HMES_algo.png"
   ref: "hmes-spdrl"
