@@ -12,8 +12,8 @@ redirect_from:
 * Basic config options: _config.yml
 * Top navigation bar config: _data/navigation.yml
 * Single pages: _pages/
+* Publications list: `_data/publications.yml` (add new entries directly in this file)
 * Collections of pages are .md or .html files in:
-  * _publications/
   * _project/
   * _posts/
   * _teaching/

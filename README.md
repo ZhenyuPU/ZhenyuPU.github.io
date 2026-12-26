@@ -58,7 +58,7 @@ docker run -p 4000:4000 --rm -v $(pwd):/usr/src/app jekyll-site
 
 **_pages**: there are page contents in the fold `_pages`. You can modify the home page(about.md), and cv page(cv.md).
 
-**_publications**: include the markdown files for the whole publications. You can add your publications in it. Just remember edit them in an appropriate format.
+**_data/publications.yml**: single source of truth for the homepage publications list. Append a new entry to add a paper; the homepage sorts entries by `date` automatically. Put PDFs in `/files/papers/` and thumbnails in `/images/publications/`.
 
 **navigation.html**: set the navigation.
 

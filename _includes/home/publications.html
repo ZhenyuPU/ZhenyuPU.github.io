@@ -1,43 +1,71 @@
-{% assign publications = site.publications | sort: "date" | reverse %}
+{% assign publications = site.data.publications | sort: "date" | reverse %}
 <section id="publications" class="home-section" aria-labelledby="publications-title">
   <div class="section-heading">
     <h2 id="publications-title"><span class="section-heading__icon" aria-hidden="true">📝</span> Publications</h2>
   </div>
 
   <div class="publication-list">
-    {% for post in publications %}
-      {% assign pdf_url = post.paperurl | relative_url %}
-      <article id="pub-{{ post.ref }}" class="publication">
-        <a
-          class="publication__media"
-          href="{{ pdf_url }}"
-          target="_blank"
-          rel="noopener"
-          aria-label="Open PDF: {{ post.title | escape }}"
-        >
-          {% if post.header.teaser %}
+    {% for pub in publications %}
+      {% assign pdf_url = "" %}
+      {% if pub.pdf %}
+        {% assign pdf_url = pub.pdf %}
+        {% unless pub.pdf contains "://" %}
+          {% assign pdf_url = pub.pdf | relative_url %}
+        {% endunless %}
+      {% endif %}
+      {% assign image_url = "" %}
+      {% if pub.image %}
+        {% assign image_url = pub.image %}
+        {% unless pub.image contains "://" %}
+          {% assign image_url = pub.image | relative_url %}
+        {% endunless %}
+      {% endif %}
+      <article id="pub-{{ pub.ref | default: forloop.index }}" class="publication">
+        {% if pub.pdf %}
+          <a
+            class="publication__media"
+            href="{{ pdf_url }}"
+            target="_blank"
+            rel="noopener"
+            aria-label="Open PDF: {{ pub.title | escape }}"
+          >
+            {% if pub.image %}
+              <img
+                src="{{ image_url }}"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              >
+            {% endif %}
+          </a>
+        {% elsif pub.image %}
+          <div class="publication__media">
             <img
-              src="{{ post.header.teaser | relative_url }}"
+              src="{{ image_url }}"
               alt=""
               loading="lazy"
               decoding="async"
             >
-          {% endif %}
-        </a>
+          </div>
+        {% endif %}
 
         <div class="publication__body">
-          <p class="publication__venue">{{ post.venue }}</p>
+          <p class="publication__venue">{{ pub.venue }}</p>
           <h3 class="publication__title">
-            <a href="{{ pdf_url }}" target="_blank" rel="noopener">{{ post.title }}</a>
+            {% if pub.pdf %}
+              <a href="{{ pdf_url }}" target="_blank" rel="noopener">{{ pub.title }}</a>
+            {% else %}
+              {{ pub.title }}
+            {% endif %}
           </h3>
-          <p class="publication__authors">{{ post.authors | replace: "Zhenyu Pu", "<strong>Zhenyu Pu</strong>" }}</p>
-          <div class="publication__links">
-            {% if post.paperurl %}
+          <p class="publication__authors">{{ pub.authors | replace: "Zhenyu Pu", "<strong>Zhenyu Pu</strong>" }}</p>
+          {% if pub.pdf %}
+            <div class="publication__links">
               <a class="publication__pdf" href="{{ pdf_url }}" target="_blank" rel="noopener">
                 PDF <span aria-hidden="true">↗</span>
               </a>
-            {% endif %}
-          </div>
+            </div>
+          {% endif %}
         </div>
       </article>
     {% endfor %}
