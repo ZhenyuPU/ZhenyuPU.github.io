@@ -935,12 +935,6 @@ html.home-html {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.35s var(--home-ease);
-}
-
-.publication__media:hover img,
-.publication__media:focus-visible img {
-  transform: scale(1.025);
 }
 
 .publication__venue {
@@ -955,19 +949,12 @@ html.home-html {
 
 .publication__title {
   margin: 0;
+  color: var(--home-ink);
   font-family: var(--home-serif);
   font-size: 1.14rem;
   font-weight: 600;
   letter-spacing: -0.008em;
   line-height: 1.4;
-}
-
-.publication__title a {
-  color: var(--home-ink);
-}
-
-.publication__title a:hover {
-  color: var(--home-accent);
 }
 
 .publication__authors {

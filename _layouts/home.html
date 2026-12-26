@@ -22,17 +22,6 @@
       </main>
     </div>
 
-    <footer class="home-footer">
-      <div class="home-footer__inner">
-        <p>© {{ site.time | date: "%Y" }} Zhenyu Pu</p>
-        <p>
-          <a href="{{ '/files/ZhenyuPuCV.pdf' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" target="_blank" rel="noopener">CV (PDF)</a>
-          <span aria-hidden="true">·</span>
-          <a href="https://scholar.google.com/citations?user=aIYtljoAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-        </p>
-      </div>
-    </footer>
-
     {% include home/lightbox.html %}
 
     {% include analytics.html %}

@@ -21,24 +21,7 @@
         {% endunless %}
       {% endif %}
       <article id="pub-{{ pub.ref | default: forloop.index }}" class="publication">
-        {% if pub.pdf %}
-          <a
-            class="publication__media"
-            href="{{ pdf_url }}"
-            target="_blank"
-            rel="noopener"
-            aria-label="Open PDF: {{ pub.title | escape }}"
-          >
-            {% if pub.image %}
-              <img
-                src="{{ image_url }}"
-                alt=""
-                loading="lazy"
-                decoding="async"
-              >
-            {% endif %}
-          </a>
-        {% elsif pub.image %}
+        {% if pub.image %}
           <div class="publication__media">
             <img
               src="{{ image_url }}"
@@ -51,13 +34,7 @@
 
         <div class="publication__body">
           <p class="publication__venue">{{ pub.venue }}</p>
-          <h3 class="publication__title">
-            {% if pub.pdf %}
-              <a href="{{ pdf_url }}" target="_blank" rel="noopener">{{ pub.title }}</a>
-            {% else %}
-              {{ pub.title }}
-            {% endif %}
-          </h3>
+          <h3 class="publication__title">{{ pub.title }}</h3>
           <p class="publication__authors">{{ pub.authors | replace: "Zhenyu Pu", "<strong>Zhenyu Pu</strong>" }}</p>
           {% if pub.pdf %}
             <div class="publication__links">
