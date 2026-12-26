@@ -415,6 +415,18 @@ html.home-html {
   line-height: 1.25;
 }
 
+.section-heading__symbol {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  color: var(--home-accent);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .section-heading__icon {
   font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
   font-size: 1.08em;

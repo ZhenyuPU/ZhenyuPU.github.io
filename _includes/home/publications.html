@@ -1,7 +1,12 @@
 {% assign publications = site.data.publications | sort: "date" | reverse %}
 <section id="publications" class="home-section" aria-labelledby="publications-title">
   <div class="section-heading">
-    <h2 id="publications-title"><span class="section-heading__icon" aria-hidden="true">📝</span> Publications</h2>
+    <h2 id="publications-title">
+      <svg class="section-heading__symbol" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>
+      </svg>
+      Publications
+    </h2>
   </div>
 
   <div class="publication-list">
