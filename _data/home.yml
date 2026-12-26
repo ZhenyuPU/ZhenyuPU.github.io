@@ -1,18 +1,24 @@
 profile:
   name: "Zhenyu Pu"
   name_cn: "蒲溱宇"
-  role: "M.S. Candidate in Control Science and Engineering"
+  role: "M.S. Candidate"
   affiliation:
-    - "Xi'an Jiaotong University"
-    - "Institute of Systems Engineering"
     - "School of Automation Science and Engineering"
-  advisor: "Advised by Prof. Yu Yang"
+    - "Xi'an Jiaotong University"
+    # - "Institute of Systems Engineering"
+  # advisor: "Advised by Prof. Yu Yang"
   location: "Xi'an, China"
 
 about:
-  - "I am an M.S. candidate in Control Science and Engineering at Xi'an Jiaotong University, affiliated with the Institute of Systems Engineering, School of Automation Science and Engineering, and advised by Prof. Yu Yang."
-  - "My research lies in learning-based control and decision-making for complex dynamical systems, with a particular interest in model-augmented reinforcement learning and dynamics modeling. I integrate physical knowledge and learned dynamics into reinforcement learning to enable reliable, adaptive, and data-efficient decision-making."
-  - "I am particularly interested in extending these approaches to robotic systems, including safe and agile locomotion, embodied intelligence, and autonomous robot control. I also work on AI data centers and integrated energy systems, where these ideas meet real-world thermal, power, and scheduling constraints."
+  intro: "I am a **third-year M.S. candidate** in Control Science and Engineering at Xi'an Jiaotong University, affiliated with the Institute of Systems Engineering, School of Automation Science and Engineering, and advised by **[Prof. Yu Yang (杨玉)](https://gr.xjtu.edu.cn/yangyu21/)**. My research spans **dynamics modeling**, **reinforcement learning**, and **learning-based optimization and control** for complex cyber-physical systems, with a focus on:"
+  focus:
+    - title: "AI data centers"
+      text: "Modeling thermal dynamics and jointly optimizing thermal management and workload scheduling to enable computing–power–thermal coordination."
+    - title: "Multi-energy systems"
+      text: "Coordinating electricity, heating, and cooling schedules under uncertainty."
+    - title: "Autonomous systems and robotics"
+      text: "Extending learning-based modeling and control to real-world autonomous systems, including robots and other autonomous agents."
+  closing: "I welcome discussions and collaborations on related topics — feel free to get in touch."
 
 research:
   - title: "Model-Augmented Reinforcement Learning"
@@ -29,22 +35,23 @@ research_experience:
     title: "Optimized Scheduling Method for Multi-Stakeholder Low-Carbon Computing Service Systems"
     organization: "National Key R&D Program of China"
     bullets:
-      - "Developed hierarchical power models for AI data centers to characterize power consumption across chip, server, and rack levels."
-      - "Proposed a hybrid physics-data framework for control-oriented thermal dynamic modeling, capturing operating-dependent thermal coupling among racks and cooling infrastructures in large-scale hybrid air-and-liquid cooled data centers."
-      - "Investigating reinforcement learning-based workload scheduling under coupled computing, energy, and thermal constraints in large-scale AI data centers (in progress)."
+      - "Developed **hierarchical power models** for AI data centers to characterize power consumption across chip, server, and rack levels."
+      - "Proposed a **hybrid physics-data framework** for control-oriented thermal dynamic modeling, capturing operating-dependent thermal coupling among racks and cooling infrastructures in large-scale hybrid air-and-liquid cooled data centers."
+      - "Developing an **offline-to-online reinforcement learning framework** for thermal management optimization, leveraging real-world operational data and a simulation environment to improve policy learning and adaptive control under dynamic operating conditions."
+      - "Investigating a **learning-based workload scheduling framework** under coupled computing, energy, and thermal dynamics to enable adaptive decision-making in large-scale AI data centers."
   - period: "2024 – Present"
     title: "Coordinated Operation of Hydrogen-Integrated Multi-Energy Supply-Demand Systems"
     organization: "National Key R&D Program of China"
     bullets:
       - "Developed an operational optimization model for hydrogen-based multi-energy systems capturing the nonlinear, coupled thermal, electrochemical, and pressure dynamics of electrolyzers, fuel cells, and hydrogen tanks."
-      - "Developed a self-predictive deep reinforcement learning framework that learns latent state-action transition representations from trajectory data and leverages the learned dynamics to improve value estimation."
+      - "Developed a **self-predictive deep reinforcement learning framework** that learns latent state-action transition representations from trajectory data and leverages the learned dynamics to improve value estimation."
       - "Evaluated the proposed method against standard deep RL baselines in terms of convergence speed, training stability, and policy performance."
   - period: "2025 – 2026"
     title: "End-to-End Learning for Data Center Integrated Energy System Scheduling"
     organization: ""
     bullets:
       - "Developed a multi-energy operational optimization model coordinating electricity, heating, and cooling between integrated energy systems and data centers, including data-center heat recovery."
-      - "Proposed an end-to-end learning framework that integrates uncertainty forecasting and optimization modules to balance prediction accuracy with downstream operational performance."
+      - "Proposed an **end-to-end learning framework** that integrates uncertainty forecasting and optimization modules to balance prediction accuracy with downstream operational performance."
       - "Constructed a differentiable optimization layer based on Lagrangian dual methods to enable task-oriented end-to-end scheduling."
 
 education:
@@ -80,7 +87,11 @@ awards:
     highlight: false
   - title: "National Scholarship"
     organization: "Ministry of Education of China"
-    year: "2021, 2022"
+    year: "2022"
+    highlight: true
+  - title: "National Scholarship"
+    organization: "Ministry of Education of China (two times)"
+    year: "2021"
     highlight: true
   - title: "First Prize in Shaanxi Division"
     organization: "Contemporary Undergraduate Mathematical Contest in Modeling"

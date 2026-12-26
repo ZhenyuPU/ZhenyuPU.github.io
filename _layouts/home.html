@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="home-html">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
@@ -14,10 +14,11 @@
 
       <main id="main-content" class="home-main">
         {% include home/about.html %}
-        {% include home/experience.html %}
-        {% include home/research.html %}
+        {% include home/education.html %}
         {% include home/publications.html %}
+        {% include home/research_projects.html %}
         {% include home/project.html %}
+        {% include home/honors.html %}
       </main>
     </div>
 
@@ -25,7 +26,7 @@
       <div class="home-footer__inner">
         <p>© {{ site.time | date: "%Y" }} Zhenyu Pu</p>
         <p>
-          <a href="{{ '/files/ZhenyuPuCV.pdf?v=2026-12-18' | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>
+          <a href="{{ '/files/ZhenyuPuCV.pdf' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" target="_blank" rel="noopener">CV (PDF)</a>
           <span aria-hidden="true">·</span>
           <a href="https://scholar.google.com/citations?user=aIYtljoAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
         </p>

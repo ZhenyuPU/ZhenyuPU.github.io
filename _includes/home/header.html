@@ -1,7 +1,11 @@
-{% assign cv_url = '/files/ZhenyuPuCV.pdf?v=2026-12-18' | relative_url %}
+{% assign cv_version = site.time | date: '%Y%m%d%H%M' %}
+{% assign cv_url = '/files/ZhenyuPuCV.pdf' | relative_url | append: '?v=' | append: cv_version %}
 <header class="home-header">
   <div class="home-header__inner">
-    <a class="home-brand" href="#about" aria-label="Zhenyu Pu — back to top">Zhenyu Pu</a>
+    <a class="home-brand" href="#about" aria-label="Zhenyu Pu — back to top">
+      <span class="home-brand__mark" aria-hidden="true">ZP</span>
+      <span class="home-brand__label">Zhenyu Pu</span>
+    </a>
 
     <button class="home-nav-toggle" type="button" aria-controls="home-nav" aria-expanded="false">
       <span class="home-nav-toggle__label">Menu</span>
@@ -13,10 +17,11 @@
 
     <nav id="home-nav" class="home-nav" aria-label="Primary navigation">
       <a href="#about" data-nav-link>About Me</a>
-      <a href="#experience" data-nav-link>Experience</a>
-      <a href="#research" data-nav-link>Research</a>
+      <a href="#education" data-nav-link>Education</a>
       <a href="#publications" data-nav-link>Publications</a>
-      <a href="#projects" data-nav-link>Projects</a>
+      <a href="#research-projects" data-nav-link>Research Projects</a>
+      <a href="#projects" data-nav-link>Testbed</a>
+      <a href="#honors" data-nav-link>Honors</a>
       <a class="home-nav__cv" href="{{ cv_url }}" target="_blank" rel="noopener">
         CV <span aria-hidden="true">↗</span>
       </a>

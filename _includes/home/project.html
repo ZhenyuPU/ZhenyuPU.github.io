@@ -2,8 +2,7 @@
 {% if project %}
 <section id="projects" class="home-section" aria-labelledby="projects-title">
   <div class="section-heading">
-    <p class="section-kicker">Selected Project</p>
-    <h2 id="projects-title">Projects</h2>
+    <h2 id="projects-title"><span class="section-heading__icon" aria-hidden="true">🧪</span> Testbed Construction</h2>
   </div>
 
   <article class="project-card">
@@ -11,21 +10,10 @@
       <div class="project-card__heading">
         <h3>{{ project.title }}</h3>
         <p class="project-card__subtitle">{{ project.subtitle }}</p>
+        {% if project.participation %}
+          <p class="project-card__participation">{{ project.participation }}</p>
+        {% endif %}
       </div>
-      <dl class="project-meta">
-        <div>
-          <dt>Role</dt>
-          <dd>{{ project.role }}</dd>
-        </div>
-        <div>
-          <dt>Affiliation</dt>
-          <dd>{{ project.institution }}</dd>
-        </div>
-        <div>
-          <dt>Status</dt>
-          <dd>{{ project.status }}</dd>
-        </div>
-      </dl>
     </header>
 
     <p class="project-overview">{{ project.overview }}</p>
@@ -64,44 +52,6 @@
         </figure>
       {% endfor %}
     </div>
-
-    <div class="project-detail">
-      <h4>My Contributions</h4>
-      <ol class="project-contributions">
-        {% for item in project.contributions %}
-          <li>
-            <h5>{{ item.title }}</h5>
-            <p>{{ item.text }}</p>
-          </li>
-        {% endfor %}
-      </ol>
-    </div>
-
-    <div class="project-detail">
-      <h4>Experiments &amp; Capabilities</h4>
-      <div class="capability-grid">
-        {% for item in project.capabilities %}
-          <article class="capability">
-            <h5>{{ item.title }}</h5>
-            <p>{{ item.text }}</p>
-          </article>
-        {% endfor %}
-      </div>
-    </div>
-
-    {% if project.related_publications %}
-      <div class="project-related">
-        <p class="project-related__label">Related publication</p>
-        {% for related in project.related_publications %}
-          <p class="project-related__title">
-            <a href="#pub-{{ related.ref }}">{{ related.label }}</a>
-          </p>
-          {% if related.note %}
-            <p class="project-related__note">{{ related.note }}</p>
-          {% endif %}
-        {% endfor %}
-      </div>
-    {% endif %}
   </article>
 </section>
 {% endif %}

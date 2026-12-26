@@ -1,0 +1,26 @@
+<section id="research-projects" class="home-section" aria-labelledby="research-projects-title">
+  <div class="section-heading">
+    <h2 id="research-projects-title"><span class="section-heading__icon" aria-hidden="true">📂</span> Research Projects</h2>
+  </div>
+
+  <div class="experience-list">
+    {% for item in site.data.home.research_experience %}
+      <article class="experience-item">
+        <div class="experience-item__head">
+          <div>
+            <h4>{{ item.title }}</h4>
+            {% if item.organization and item.organization != "" %}
+              <p class="experience-item__org">{{ item.organization }}</p>
+            {% endif %}
+          </div>
+          <p class="experience-item__period">{{ item.period }}</p>
+        </div>
+        <ul>
+          {% for bullet in item.bullets %}
+            <li>{{ bullet | markdownify | remove: "<p>" | remove: "</p>" | strip_newlines | strip }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+    {% endfor %}
+  </div>
+</section>

@@ -95,7 +95,7 @@
   function updateActiveSection() {
     if (!sections.length) return;
 
-    var offset = 64 + Math.min(220, window.innerHeight * 0.3);
+    var offset = 56 + Math.min(220, window.innerHeight * 0.3);
     var scrollPosition = window.scrollY + offset;
     var current = sections[0];
 

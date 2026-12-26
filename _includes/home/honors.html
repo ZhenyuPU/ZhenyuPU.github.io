@@ -1,0 +1,17 @@
+<section id="honors" class="home-section" aria-labelledby="honors-title">
+  <div class="section-heading">
+    <h2 id="honors-title"><span class="section-heading__icon" aria-hidden="true">🏅</span> Honors and Awards</h2>
+  </div>
+
+  <ul class="awards-list">
+    {% for award in site.data.home.awards %}
+      <li class="award-card">
+        <span class="award-card__icon" aria-hidden="true">🏆</span>
+        <p class="award-card__text">
+          <span class="award-card__year">{{ award.year }}</span><span class="award-card__sep">,</span>
+          <span class="award-card__title">{{ award.title }}</span>{% if award.organization and award.organization != "" %}<span class="award-card__org">, {{ award.organization }}</span>{% endif %}
+        </p>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

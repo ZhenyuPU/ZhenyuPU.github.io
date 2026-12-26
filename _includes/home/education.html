@@ -1,0 +1,18 @@
+<section id="education" class="home-section" aria-labelledby="education-title">
+  <div class="section-heading">
+    <h2 id="education-title"><span class="section-heading__icon" aria-hidden="true">🎓</span> Education</h2>
+  </div>
+
+  <ol class="timeline">
+    {% for item in site.data.home.education %}
+      <li class="timeline__item">
+        <p class="timeline__period">{{ item.period }}</p>
+        <div class="timeline__content">
+          <h4>{{ item.role }}</h4>
+          <p class="timeline__organization">{{ item.organization }}</p>
+          <p class="timeline__detail">{{ item.detail }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
