@@ -13,7 +13,12 @@
               {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            {% assign link_href = domain | append: link.url %}
+            {% if link.url == '/files/CV.pdf' %}
+              {% assign cv_query = site.time | date: '%Y%m%d%H%M%S' %}
+              {% assign link_href = link_href | append: '?v=' | append: cv_query %}
+            {% endif %}
+            <li class="masthead__menu-item"><a href="{{ link_href }}">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>

@@ -20,15 +20,8 @@ about:
       text: "Extending learning-based modeling and control to real-world autonomous systems, including robots and other autonomous agents."
   closing: "I welcome discussions and collaborations on related topics — feel free to get in touch."
 
-research:
-  - title: "Model-Augmented Reinforcement Learning"
-    description: "Integrating physical knowledge and learned dynamics into reinforcement learning to enable reliable, adaptive, and data-efficient decision-making."
-  - title: "Dynamics Modeling & Predictive Representations"
-    description: "Hybrid physics-data dynamics, self-predictive latent models, and control-oriented modeling of complex dynamical systems."
-  - title: "Robotics & Embodied Intelligence"
-    description: "Extending model-augmented learning to robotic systems, including safe and agile locomotion, embodied intelligence, and autonomous robot control."
-  - title: "Energy Systems & AI Data Centers"
-    description: "Applying learning-based control and optimization to integrated energy systems, data-center thermal management, and computing-workload scheduling."
+research: >-
+  My research interests lie in reinforcement learning and learning-based control for dynamic physical systems, with a focus on **model-augmented reinforcement learning, physics-informed dynamics learning, and world models**. I am particularly interested in developing data-efficient and robust learning methods for complex physical systems under model uncertainty, environmental disturbances, and limited interaction data. I aim to extend these approaches to **embodied AI and robotics**, developing effective and robust decision-making methods for robots interacting with dynamic physical environments.
 
 research_experience:
   - period: "2025 – Present"

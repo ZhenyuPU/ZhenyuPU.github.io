@@ -864,44 +864,25 @@ html.home-html {
 /* Research
    ========================================================================== */
 
-.research-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 13px;
-}
-
-.research-item {
-  padding: 18px 20px;
+.research-statement {
+  padding: 22px 24px;
   background: var(--home-surface);
   border: 1px solid var(--home-line);
+  border-left: 3px solid var(--home-accent);
   border-radius: 14px;
   box-shadow: var(--home-shadow-sm);
-  transition: transform 0.28s var(--home-ease), border-color 0.28s var(--home-ease), box-shadow 0.28s var(--home-ease);
 }
 
-.research-item:hover {
-  transform: translateY(-3px);
-  border-color: var(--home-accent-line);
-  box-shadow: var(--home-shadow-md);
-}
-
-.research-item h3 {
-  margin: 0 0 7px;
-  padding-left: 12px;
-  color: var(--home-ink);
-  border-left: 3px solid var(--home-accent);
-  font-family: var(--home-sans);
-  font-size: 0.98rem;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  line-height: 1.35;
-}
-
-.research-item p {
+.research-statement p {
   margin: 0;
-  color: var(--home-muted);
-  font-size: 0.85rem;
-  line-height: 1.66;
+  color: var(--home-body-text);
+  font-size: 0.96rem;
+  line-height: 1.78;
+}
+
+.research-statement strong {
+  color: var(--home-ink);
+  font-weight: 700;
 }
 
 /* Publications
@@ -1852,12 +1833,13 @@ html.home-html {
     padding: 12px 14px;
   }
 
-  .research-list {
-    grid-template-columns: minmax(0, 1fr);
+  .research-statement {
+    padding: 17px 18px;
+    border-radius: 12px;
   }
 
-  .research-item {
-    padding: 16px;
+  .research-statement p {
+    font-size: 0.92rem;
   }
 
   .publication {

@@ -3,12 +3,7 @@
     <h2 id="research-title"><span class="section-heading__icon" aria-hidden="true">💬</span> Research Interests</h2>
   </div>
 
-  <div class="research-list">
-    {% for area in site.data.home.research %}
-      <article class="research-item">
-        <h3>{{ area.title }}</h3>
-        <p>{{ area.description }}</p>
-      </article>
-    {% endfor %}
+  <div class="research-statement">
+    {{ site.data.home.research | markdownify }}
   </div>
 </section>

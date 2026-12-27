@@ -1,7 +1,7 @@
 {% assign about = site.data.home.about %}
 {% assign profile = site.data.home.profile %}
-{% assign cv_version = site.time | date: '%Y%m%d%H%M' %}
-{% assign cv_url = '/files/ZhenyuPuCV.pdf' | relative_url | append: '?v=' | append: cv_version %}
+{% assign cv_version = site.time | date: '%Y%m%d%H%M%S' %}
+{% assign cv_url = '/files/CV.pdf' | relative_url | append: '?v=' | append: cv_version %}
 <section id="about" class="home-section" aria-labelledby="about-title">
   <div class="about-card">
     <header class="about-head">
