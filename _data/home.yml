@@ -58,15 +58,13 @@ education:
   - period: "2024.09 – Present"
     role: "M.S. in Control Science and Engineering"
     organization: "Xi'an Jiaotong University"
-    detail: "Advisor: Prof. Yu Yang · GPA: 3.55/4.0 (88.57/100)"
+    detail: "Advisor: Prof. Yu Yang"
   - period: "2022.09 – 2024.04"
     role: "General Engineering Program, Specialization in Artificial Intelligence"
     organization: "École Centrale de Nantes, France"
-    detail: "GPA: 3.63/4.0 (2022–2023) · 3.57/4.0 (2023–2024)"
   - period: "2020.09 – 2024.06"
     role: "B.E. in Energy and Power Engineering"
     organization: "Xi'an Jiaotong University"
-    detail: "GPA: 3.78/4.3 (89.8/100)"
 
 awards:
   - title: "Outstanding Graduate Student"
