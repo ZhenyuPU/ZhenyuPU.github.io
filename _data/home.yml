@@ -16,7 +16,7 @@ about:
       text: "Modeling thermal dynamics and jointly optimizing thermal management and workload scheduling to enable computing–power–thermal coordination."
     - title: "Multi-energy systems"
       text: "Coordinating electricity, heating, and cooling schedules under uncertainty."
-    - title: "Autonomous systems and robotics"
+    - title: "Autonomous agent systems"
       text: "Extending learning-based modeling and control to real-world autonomous systems, including robots and other autonomous agents."
   closing: "I welcome discussions and collaborations on related topics — feel free to get in touch."
 

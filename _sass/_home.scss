@@ -1039,10 +1039,26 @@ html.home-html {
   line-height: 1.55;
 }
 
+.project-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 12px;
+}
+
+.project-card__link {
+  color: var(--home-accent);
+  font-size: 0.86rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .project-card__participation {
   display: inline-flex;
   align-items: center;
-  margin: 12px 0 0;
+  margin: 0;
   padding: 4px 11px;
   color: var(--home-accent);
   background: var(--home-accent-soft);
@@ -1087,6 +1103,10 @@ html.home-html {
   color: var(--home-body-text);
   font-size: 1rem;
   line-height: 1.76;
+
+  @media (min-width: 641px) {
+    text-align: justify;
+  }
 }
 
 .project-stats {

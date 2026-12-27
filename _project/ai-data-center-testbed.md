@@ -1,22 +1,17 @@
 ---
 title: "AI Server Rack Testbed & Digital Twin"
-subtitle: "An instrumented rack-level platform for thermal modeling, data acquisition, and closed-loop cooling control"
+subtitle: "An instrumented rack-level platform for data acquisition, thermal modeling and closed-loop cooling control"
 collection: project
 featured: true
 permalink: /projects/ai-data-center-testbed/
 participation: "Key Participant"
+platform_url: "https://desktop-impg65m.tailbeb157.ts.net/"
 image: "/images/projects/testbed/testbed-overview.webp"
 overview: >-
-  The AI server-rack testbed is an instrumented experimental platform for studying
-  thermal dynamics, energy management, and closed-loop cooling control in AI data
-  centers. It brings together a rack-level AI server, a dedicated wall-mounted
-  cooling unit, and synchronized field and server telemetry in one controlled
-  experimental loop, complemented by five photovoltaic panels and a stationary
-  exercise bike for on-site photovoltaic and kinetic energy harvesting. The
-  platform supports control-oriented thermal modeling, multi-source sensing and
-  data acquisition, real-time 3D digital-twin monitoring, and the development and
-  validation of thermal-management, workload-scheduling, and cooling-control
-  strategies before deployment at scale.
+  The AI server-rack testbed is an experimental platform for studying
+  thermal dynamics, energy management, and closed-loop cooling control in AI data centers. It brings together a rack-level AI server, a wall-mounted cooling unit, five photovoltaic panels, and an exercise bike for on-site photovoltaic and kinetic energy harvesting.
+  The platform supports control-oriented thermal modeling, multi-source sensing and data acquisition, real-time 3D digital-twin monitoring, and the development and validation of thermal-management, workload-scheduling, and cooling-control
+  strategies.
 stats:
   - value: "NVIDIA L20"
     label: "AI server"
@@ -30,6 +25,12 @@ stats:
     label: "Photovoltaic panels"
   - value: "1"
     label: "Exercise bike"
+  - value: "6"
+    label: "Temperature and Humidity Sensor"
+  - value: "2"
+    label: "CO₂ Sensor"
+  - value: "1"
+    label: "Illuminance Sensor"
 gallery:
   - image: "/images/projects/testbed/testbed-overview.webp"
     alt: "Enclosed rack-room testbed with a glass partition, an AI server rack, and a wall-mounted cooling unit."

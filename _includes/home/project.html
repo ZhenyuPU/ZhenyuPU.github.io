@@ -18,9 +18,14 @@
       <div class="project-card__heading">
         <h3>{{ project.title }}</h3>
         <p class="project-card__subtitle">{{ project.subtitle }}</p>
-        {% if project.participation %}
-          <p class="project-card__participation">{{ project.participation }}</p>
-        {% endif %}
+        <div class="project-card__meta">
+          {% if project.participation %}
+            <p class="project-card__participation">{{ project.participation }}</p>
+          {% endif %}
+          {% if project.platform_url %}
+            <a class="project-card__link" href="{{ project.platform_url | escape }}" target="_blank" rel="noopener noreferrer">Digital Twin Platform <span aria-hidden="true">↗</span></a>
+          {% endif %}
+        </div>
       </div>
     </header>
 
