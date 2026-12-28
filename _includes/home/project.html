@@ -34,7 +34,7 @@
         <button type="button" class="testbed-photo" data-lightbox
                 data-lightbox-src="{{ item.image | relative_url }}" data-lightbox-caption="{{ item.caption | escape }}"
                 data-lightbox-alt="{{ item.alt | escape }}" aria-label="Enlarge {{ item.label | escape }}">
-          <img src="{{ item.preview | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy">
+          <img src="{{ item.preview | default: item.image | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy">
           <span>{{ item.label | escape }}</span>
         </button>
       {% endfor %}

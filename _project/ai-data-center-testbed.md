@@ -33,12 +33,10 @@ stats:
     label: "Illuminance Sensor"
 gallery:
   - image: "/images/projects/testbed/fig1.jpg"
-    preview: "/images/projects/testbed/fig1.webp"
     alt: "Enclosed rack-room testbed with a glass partition, an AI server rack, and a wall-mounted cooling unit."
     label: "Physical testbed"
     caption: "The enclosed rack-room platform with the AI server rack and dedicated cooling unit."
   - image: "/images/projects/testbed/fig2.jpg"
-    preview: "/images/projects/testbed/fig2.webp"
     alt: "View inside the enclosure showing the AI server rack, rack-mounted equipment, and cooling unit."
     label: "Rack & cooling"
     caption: "Inside the enclosure: rack-mounted computing equipment and the wall-mounted cooling unit."
