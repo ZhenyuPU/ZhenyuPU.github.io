@@ -29,6 +29,31 @@
       </div>
     </header>
 
+    <div class="testbed">
+      {% for item in project.gallery %}
+        <button type="button" class="testbed-photo" data-lightbox
+                data-lightbox-src="{{ item.image | relative_url }}" data-lightbox-caption="{{ item.caption | escape }}"
+                data-lightbox-alt="{{ item.alt | escape }}" aria-label="Enlarge {{ item.label | escape }}">
+          <img src="{{ item.preview | relative_url }}" alt="{{ item.alt | escape }}" loading="lazy">
+          <span>{{ item.label | escape }}</span>
+        </button>
+      {% endfor %}
+      <div class="twin">
+        <div class="twin-heading">DC TwinLab <span aria-live="polite" class="twin-status"></span></div>
+        <div class="twin-view">
+          {% for item in project.screens %}
+            <button type="button" class="twin-screen" data-label="{{ item.label | escape }}" data-lightbox {% unless forloop.first %}hidden{% endunless %}
+                    data-lightbox-src="{{ item.image | relative_url }}" data-lightbox-caption="{{ item.caption | escape }}"
+                    data-lightbox-alt="{{ item.caption | escape }}" aria-label="Enlarge {{ item.label }}">
+              <img src="{{ item.image | relative_url }}" alt="{{ item.caption | escape }}" loading="lazy">
+            </button>
+          {% endfor %}
+          <button type="button" class="twin-arrow twin-prev" aria-label="Previous system view">&#8249;</button>
+          <button type="button" class="twin-arrow twin-next" aria-label="Next system view">&#8250;</button>
+        </div>
+      </div>
+    </div>
+
     <p class="project-overview">{{ project.overview }}</p>
 
     <div class="project-stats" aria-label="Platform specifications">
@@ -40,31 +65,6 @@
       {% endfor %}
     </div>
 
-    <div class="project-gallery" aria-label="Project photo gallery">
-      {% for item in project.gallery %}
-        <figure class="project-gallery__item{% if forloop.first %} project-gallery__item--large{% endif %}">
-          <button
-            class="project-gallery__media"
-            type="button"
-            data-lightbox
-            data-lightbox-src="{{ item.image | relative_url }}"
-            data-lightbox-alt="{{ item.alt | escape }}"
-            data-lightbox-caption="{{ item.caption | escape }}"
-            aria-label="Enlarge image: {{ item.caption | escape }}"
-          >
-            <img
-              src="{{ item.image | relative_url }}"
-              alt="{{ item.alt | escape }}"
-              loading="lazy"
-              decoding="async"
-            >
-            <span class="project-gallery__label">{{ item.label }}</span>
-            <span class="project-gallery__zoom" aria-hidden="true">Enlarge</span>
-          </button>
-          <figcaption>{{ item.caption }}</figcaption>
-        </figure>
-      {% endfor %}
-    </div>
   </article>
 </section>
 {% endif %}

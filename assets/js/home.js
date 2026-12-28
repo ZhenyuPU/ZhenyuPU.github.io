@@ -127,6 +127,27 @@
     updateActiveSection();
   }
 
+  var twin = document.querySelector('.twin');
+  if (twin) {
+    var screens = twin.querySelectorAll('.twin-screen');
+    var statusText = twin.querySelector('.twin-status');
+    var activeScreen = 0;
+
+    function moveScreen(step) {
+      screens[activeScreen].hidden = true;
+      activeScreen = (activeScreen + step + screens.length) % screens.length;
+      var screen = screens[activeScreen];
+      screen.hidden = false;
+      statusText.textContent = screen.dataset.label + ' \u00b7 ' + (activeScreen + 1) + ' / ' + screens.length;
+    }
+
+    if (screens.length) {
+      moveScreen(0);
+      twin.querySelector('.twin-prev').addEventListener('click', function () { moveScreen(-1); });
+      twin.querySelector('.twin-next').addEventListener('click', function () { moveScreen(1); });
+    }
+  }
+
   /* Project image lightbox
      ========================================================================== */
   var lightbox = document.getElementById('image-lightbox');
