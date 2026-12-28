@@ -26,6 +26,6 @@
     {% include home/lightbox.html %}
 
     {% include analytics.html %}
-    <script src="{{ '/assets/js/home.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
   </body>
 </html>
